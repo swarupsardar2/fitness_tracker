@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { MapPin, Users, Salad, Dumbbell, TrendingUp, Flame } from "lucide-react";
 
 interface Props {
-  onNavigate: (section: string) => void;
+  onNavigate: (section: any) => void;
 }
 
 const quickActions = [
