@@ -22,7 +22,7 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
-        <a href="#pricing" className="hidden md:inline-block bg-primary text-primary-foreground font-display text-sm font-semibold uppercase tracking-wider px-6 py-2.5 rounded hover:opacity-90 transition-opacity">
+        <a href="/auth" className="hidden md:inline-block bg-primary text-primary-foreground font-display text-sm font-semibold uppercase tracking-wider px-6 py-2.5 rounded hover:opacity-90 transition-opacity">
           Join Now
         </a>
         <button onClick={() => setOpen(!open)} className="md:hidden text-foreground">
@@ -46,7 +46,7 @@ const Navbar = () => {
                 </li>
               ))}
               <li>
-                <a href="#pricing" className="bg-primary text-primary-foreground font-display text-sm font-semibold uppercase tracking-wider px-6 py-2.5 rounded">
+                <a href="/auth" className="bg-primary text-primary-foreground font-display text-sm font-semibold uppercase tracking-wider px-6 py-2.5 rounded">
                   Join Now
                 </a>
               </li>
