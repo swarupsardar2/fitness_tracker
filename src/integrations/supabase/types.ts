@@ -14,7 +14,189 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      diet_plans: {
+        Row: {
+          calories_target: number | null
+          created_at: string
+          id: string
+          plan_data: Json
+          title: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          calories_target?: number | null
+          created_at?: string
+          id?: string
+          plan_data?: Json
+          title: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          calories_target?: number | null
+          created_at?: string
+          id?: string
+          plan_data?: Json
+          title?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      profiles: {
+        Row: {
+          activity_level: string | null
+          age: number | null
+          avatar_url: string | null
+          created_at: string
+          fitness_goal: string | null
+          full_name: string
+          gender: string | null
+          height_cm: number | null
+          id: string
+          location_lat: number | null
+          location_lng: number | null
+          updated_at: string
+          user_id: string
+          weight_kg: number | null
+        }
+        Insert: {
+          activity_level?: string | null
+          age?: number | null
+          avatar_url?: string | null
+          created_at?: string
+          fitness_goal?: string | null
+          full_name?: string
+          gender?: string | null
+          height_cm?: number | null
+          id?: string
+          location_lat?: number | null
+          location_lng?: number | null
+          updated_at?: string
+          user_id: string
+          weight_kg?: number | null
+        }
+        Update: {
+          activity_level?: string | null
+          age?: number | null
+          avatar_url?: string | null
+          created_at?: string
+          fitness_goal?: string | null
+          full_name?: string
+          gender?: string | null
+          height_cm?: number | null
+          id?: string
+          location_lat?: number | null
+          location_lng?: number | null
+          updated_at?: string
+          user_id?: string
+          weight_kg?: number | null
+        }
+        Relationships: []
+      }
+      progress_logs: {
+        Row: {
+          body_fat_pct: number | null
+          created_at: string
+          id: string
+          logged_at: string
+          notes: string | null
+          user_id: string
+          weight_kg: number | null
+          workout_completed: boolean | null
+        }
+        Insert: {
+          body_fat_pct?: number | null
+          created_at?: string
+          id?: string
+          logged_at?: string
+          notes?: string | null
+          user_id: string
+          weight_kg?: number | null
+          workout_completed?: boolean | null
+        }
+        Update: {
+          body_fat_pct?: number | null
+          created_at?: string
+          id?: string
+          logged_at?: string
+          notes?: string | null
+          user_id?: string
+          weight_kg?: number | null
+          workout_completed?: boolean | null
+        }
+        Relationships: []
+      }
+      trainers: {
+        Row: {
+          bio: string | null
+          certifications: string[] | null
+          created_at: string
+          experience_years: number | null
+          id: string
+          image_url: string | null
+          name: string
+          rating: number | null
+          specialty: string
+        }
+        Insert: {
+          bio?: string | null
+          certifications?: string[] | null
+          created_at?: string
+          experience_years?: number | null
+          id?: string
+          image_url?: string | null
+          name: string
+          rating?: number | null
+          specialty: string
+        }
+        Update: {
+          bio?: string | null
+          certifications?: string[] | null
+          created_at?: string
+          experience_years?: number | null
+          id?: string
+          image_url?: string | null
+          name?: string
+          rating?: number | null
+          specialty?: string
+        }
+        Relationships: []
+      }
+      workout_plans: {
+        Row: {
+          created_at: string
+          difficulty: string | null
+          duration_minutes: number | null
+          id: string
+          plan_data: Json
+          title: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          difficulty?: string | null
+          duration_minutes?: number | null
+          id?: string
+          plan_data?: Json
+          title: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          difficulty?: string | null
+          duration_minutes?: number | null
+          id?: string
+          plan_data?: Json
+          title?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
