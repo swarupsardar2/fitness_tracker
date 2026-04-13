@@ -33,9 +33,9 @@ const DashboardSidebar = ({ active, onNavigate }: Props) => {
 
   const sidebar = (
     <div className="flex flex-col h-full bg-card border-r border-border w-64">
-      <div className="p-6 border-b border-border">
-        <a href="/" className="font-display text-xl font-bold tracking-wider text-primary">
-          IRON<span className="text-foreground">FORGE</span>
+      <div className="p-4 border-b border-border">
+        <a href="/" className="flex items-center">
+          <img src="/logo.png" alt="IronForge" className="h-10 w-auto" />
         </a>
       </div>
       <nav className="flex-1 p-4 space-y-1">

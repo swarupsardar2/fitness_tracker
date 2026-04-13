@@ -1,22 +1,23 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logo from "@/assets/logo.png";
 
-const navItems = ["Programs", "Schedule", "Trainers", "Pricing", "Contact"];
+const navItems = ["Programs", "AI Features", "Trainers", "Pricing", "Contact"];
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-      <div className="container mx-auto flex items-center justify-between py-4 px-4">
-        <a href="/" className="font-display text-2xl font-bold tracking-wider text-primary">
-          IRON<span className="text-foreground">FORGE</span>
+      <div className="container mx-auto flex items-center justify-between py-3 px-4">
+        <a href="/" className="flex items-center gap-2">
+          <img src={logo} alt="IronForge Logo" className="h-10 w-auto" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {navItems.map((item) => (
             <li key={item}>
-              <a href={`#${item.toLowerCase()}`} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">
+              <a href={`#${item.toLowerCase().replace(" ", "-")}`} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">
                 {item}
               </a>
             </li>
@@ -40,7 +41,7 @@ const Navbar = () => {
             <ul className="flex flex-col items-center gap-4 py-6">
               {navItems.map((item) => (
                 <li key={item}>
-                  <a href={`#${item.toLowerCase()}`} onClick={() => setOpen(false)} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">
+                  <a href={`#${item.toLowerCase().replace(" ", "-")}`} onClick={() => setOpen(false)} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">
                     {item}
                   </a>
                 </li>
