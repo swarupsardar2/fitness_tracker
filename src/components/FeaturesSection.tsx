@@ -9,7 +9,7 @@ const features = [
 ];
 
 const FeaturesSection = () => (
-  <section id="programs" className="py-24 bg-secondary">
+  <section id="programs" className="py-28 bg-secondary">
     <div className="container mx-auto px-4">
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
@@ -22,20 +22,22 @@ const FeaturesSection = () => (
       <p className="text-center text-muted-foreground mb-16 max-w-md mx-auto">
         AI-driven fitness tracking with everything you need to transform your body and mind.
       </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         {features.map((f, i) => (
-          <motion.div
+          <motion.a
+            href="/auth"
             key={f.title}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.1 }}
-            className="bg-card rounded-lg p-8 text-center hover:shadow-[var(--shadow-glow)] transition-shadow duration-300"
+            className="bg-card rounded-xl p-8 text-center hover:scale-105 hover:border-primary hover:shadow-[0_0_30px_rgba(255,106,0,0.15)] border border-border transition-all duration-300 block group"
           >
             <f.icon className="mx-auto mb-4 text-primary" size={36} />
             <h3 className="font-display text-xl font-semibold mb-2">{f.title}</h3>
-            <p className="text-muted-foreground text-sm">{f.desc}</p>
-          </motion.div>
+            <p className="text-muted-foreground text-sm mb-4">{f.desc}</p>
+            <span className="text-xs text-primary/70 font-display uppercase tracking-widest group-hover:text-primary transition-colors">Login to unlock</span>
+          </motion.a>
         ))}
       </div>
     </div>
