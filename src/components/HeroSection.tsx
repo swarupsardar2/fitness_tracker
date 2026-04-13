@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import heroImg from "@/assets/hero-gym.jpg";
+import maleAthlete from "@/assets/male-athlete.jpg";
+import femaleAthlete from "@/assets/female-athlete.jpg";
 
 const HeroSection = () => (
   <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -35,7 +37,7 @@ const HeroSection = () => (
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.55 }}
-        className="flex flex-col sm:flex-row gap-4 justify-center"
+        className="flex flex-col sm:flex-row gap-4 justify-center mb-12"
       >
         <a href="#pricing" className="bg-primary text-primary-foreground font-display text-base font-semibold uppercase tracking-wider px-8 py-3.5 rounded hover:opacity-90 transition-opacity">
           Start Free Trial
@@ -43,6 +45,25 @@ const HeroSection = () => (
         <a href="#programs" className="border border-foreground/30 text-foreground font-display text-base font-semibold uppercase tracking-wider px-8 py-3.5 rounded hover:border-primary hover:text-primary transition-colors">
           View Programs
         </a>
+      </motion.div>
+
+      {/* Athlete Showcase */}
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.7, duration: 0.8 }}
+        className="flex justify-center items-end gap-6 md:gap-10 max-w-2xl mx-auto"
+      >
+        <div className="relative w-1/2 max-w-[280px] rounded-xl overflow-hidden border-2 border-primary/30 shadow-[0_0_40px_rgba(255,107,0,0.15)]">
+          <img src={maleAthlete} alt="Male athlete with great physique in gym" width={896} height={1152} className="w-full h-auto object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+          <p className="absolute bottom-3 left-0 right-0 text-center font-display text-sm tracking-widest text-primary font-semibold">STRENGTH</p>
+        </div>
+        <div className="relative w-1/2 max-w-[280px] rounded-xl overflow-hidden border-2 border-primary/30 shadow-[0_0_40px_rgba(255,107,0,0.15)]">
+          <img src={femaleAthlete} alt="Female athlete with great physique in gym" width={896} height={1152} className="w-full h-auto object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+          <p className="absolute bottom-3 left-0 right-0 text-center font-display text-sm tracking-widest text-primary font-semibold">POWER</p>
+        </div>
       </motion.div>
     </div>
   </section>
